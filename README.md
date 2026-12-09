@@ -1,5 +1,7 @@
 # Open Standards Guidebook
 
+## This guide book has been archived as of 10 Dec 2026>
+
 ## Table of Contents
 
 * [Technologies / dependencies](#technologies--dependencies)
