@@ -1,6 +1,6 @@
 # Open Standards Guidebook
 
-## This guide book has been archived as of 10 Dec 2026. New guidance can be found at [theodi.org/standard-hub](https://theodi.org/standard-hub)
+## This guide book has been archived as of 10 Dec 2026. New guidance can be found at [theodi.org/standards-hub](https://theodi.org/standards-hub)
 
 ## Table of Contents
 
